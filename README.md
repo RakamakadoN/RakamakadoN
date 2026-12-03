@@ -22,7 +22,7 @@ My approach: **understand the system → follow the evidence → reproduce the b
 <p>
   <a href="https://hub.xerj.org/contributors/RakamakadoN"><img src="https://hub.xerj.org/contributors/RakamakadoN/badge.svg" alt="XERJ Corpus Hub contributor" /></a>
   <a href="https://github.com/openai/codex-security/pull/2163"><img src="https://img.shields.io/badge/OpenAI-merged%20contributor-238636?logo=github&logoColor=white" alt="OpenAI merged open-source contribution" /></a>
-  <a href="https://www.anthropic.com/news/cyber-verification-program"><img src="https://img.shields.io/badge/Anthropic%20CVP-Defense%20Access-b96f50?style=flat" alt="Anthropic Cyber Verification Program — Defense Access" /></a>
+  <a href="https://www.anthropic.com/news/cyber-verification-program"><img src="./assets/cvp-defense-badge.svg" alt="Anthropic Cyber Verification Program — Defense Access" /></a>
   <a href="https://www.anthropic.com/claude/mythos"><img src="https://img.shields.io/badge/Claude%20Mythos%205.2-Access-286b52?style=flat" alt="Claude Mythos 5.2 — Access" /></a>
 </p>
 
